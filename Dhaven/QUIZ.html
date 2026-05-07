@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT</title>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            font-family: cursive;
+        }
+        .header{
+            display: flex;
+            height: 40px;
+            background-color: navy;
+            align-items: center;
+            justify-content: center;
+            font-size: 15px;
+        }
+        .contact{
+            margin-right: 200px;
+            color: white;
+        }
+        .contact .c, .co{
+            text-decoration: none;
+            color: white;
+            transition: 0.2s ease-in-out;
+        }
+        .c:hover, .co:hover{
+            cursor: pointer;
+            color: aqua;
+        }
+        .navlinks{
+            list-style: none;
+            display: flex;
+        }
+        .navlinks li{
+            margin-left: 10px;
+        }
+        .navlinks li a{
+            color: white;
+        }
+        .logo{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 10px;
+        }
+        .logo p{
+            margin-top: 10px;
+            color: navy;
+            text-align: center;
+        }
+        .navbar{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid skyblue;
+        }
+        .navlinks2{
+            list-style: none;
+            display: flex;
+        }
+        .navlinks2 li{
+            margin-left: 50px;
+        }
+        .navlinks2 li a{
+            text-decoration: none;
+            font-size: 13px;
+        }
+        .slider{
+            background-color: navy;
+            display: flex;
+            justify-content: center;
+        }
+        .h{
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .h li{
+            margin-left: 50px;
+        }
+        .h li a{
+            text-decoration: none;
+            font-size: 15px;
+        }
+        .con{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid lightgray;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="contact">
+            <a href="#" class="c">test@gmail.com</a> | <a href="" class="co">+97412345678</a>
+        </div>
+        <ul class="navlinks">
+            <li><a href="#">FB</a></li>
+            <li><a href="#">IG</a></li>
+            <li><a href="#">X</a></li>
+            <li><a href="#">YT</a></li>
+        </ul>
+    </div>
+    <div class="logo">
+        <img src="asd.jpeg" alt="N/A" width="100" height="70" class="rounded-circle"><p>National University<br>Est. 2026</p>
+    </div>
+    <div class="navbar">
+        <ul class="navlinks2">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Admissions</a></li>
+            <li><a href="#">Faculty</a></li>
+            <li><a href="#">Facilities</a></li>
+            <li><a href="#">Campus</a></li>
+            <li><a href="#">Library</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Careers</a></li>
+    </div>
+    <div class="slider">
+        <div id="demo" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="3"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="4"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="5"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active"><img src="Images/1.jpg" class="d-block" style="width: 950px; height: 500px;"></div>
+                <div class="carousel-item"><img src="Images/2.jpg" class="d-block" style="width: 950px; height: 500px;"></div>
+                <div class="carousel-item"><img src="Images/3.jpg" class="d-block" style="width: 950px; height: 500px;"></div>
+                <div class="carousel-item"><img src="Images/4.jpg" class="d-block" style="width: 950px; height: 500px;"></div>
+                <div class="carousel-item"><img src="Images/5.jpg" class="d-block" style="width: 950px; height: 500px;"></div>
+            </div>
+            <button type="button" class="carousel-control-prev" data-bs-target="#demo" data-bs-slide="prev">
+            </button>
+            <button type="button" class="carousel-control-next" data-bs-target="#demo" data-bs-slide="next">
+            </button>
+        </div>
+    </div>
+    <br>
+    <div class="btm">
+        <div>
+            <ul class="h">
+                <li><a href="#">University Life</a></li>
+                <li><a href="#">Graduation</a></li>
+                <li><a href="#">Athletics</a></li>
+                <li><a href="#">Social</a></li>
+            </ul>
+        </div>
+            <div class="con">
+                <div class="text" style="width: 300px; height: 500px; float: left; margin-left: 50px; text-align: justify; text-indent: 50px;">
+                    Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+                </div>
+                <div class="vid" style="float: left; margin-left: 50px;">
+                    <iframe width="500" height="300" src="https://www.youtube.com/embed/VGt-BZ-SxGI?si=-gGTq_f5baOd2gfY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
